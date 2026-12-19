@@ -7,7 +7,7 @@ Az **Ulti**, a háromszemélyes magyar kártyajáték, **React 18**, **Vite** é
 újrarajzolása, a Tell-figurákkal és a négy évszakos ásszal. Van valódi licit a talonnal, a klasszikus bemondások (Passz, Negyvenszáz,
 Ulti, Betli, Durchmars, Húszszáz, Színtelen durchmars), a piros duplázás, a kontra és a magyar pontozás.
 Egy játszma tíz osztás. Egy jól olvasható napló rögzít minden licitet és ütést.
-Önállóan **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** tizenöt játékának egyikeként is fut.
+Önállóan **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** tizennyolc játékának egyikeként is fut.
 Itt játszhatsz vele: [dulzoltan.hu/arcade/#/play/ulti](https://dulzoltan.hu/arcade/#/play/ulti).
 
 [![CI](https://github.com/ZoliQua/Ulti-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Ulti-Game/actions/workflows/ci.yml)
@@ -58,6 +58,9 @@ használja a beemelt [`src/arcade/`](./src/arcade) készleten keresztül.
 | ♠️ Solitaire | [Solitaire-Game](https://github.com/ZoliQua/Solitaire-Game) | Kártya |
 | 🎴 **Ulti** (ez a repó) | [Ulti-Game](https://github.com/ZoliQua/Ulti-Game) | Kártya |
 | 🂡 Snapszer | [Snapszer-Game](https://github.com/ZoliQua/Snapszer-Game) | Kártya |
+| ♟️ Dáma | [Checkers-Game](https://github.com/ZoliQua/Checkers-Game) | Stratégia |
+| 🔳 Szudoku | [Sudoku-Game](https://github.com/ZoliQua/Sudoku-Game) | Logika |
+| 🖼️ Nonogram | [Nonogram-Game](https://github.com/ZoliQua/Nonogram-Game) | Logika |
 
 ## ✨ Funkciók
 

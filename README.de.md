@@ -8,7 +8,7 @@ gemeinfreien Musters von József Schneider aus dem Jahr 1835, mit den Tell-Figur
 Bieten mit dem Talon, die klassischen Ansagen (Passz, Negyvenszáz, Ulti, Betli, Durchmars, Húszszáz, Színtelen durchmars), die
 Piros-Verdopplung, Kontra und die ungarische Abrechnung.
 Eine Partie hat zehn Runden. Ein gut lesbares Protokoll hält jedes Gebot und jeden Stich fest.
-Es läuft eigenständig **und** als eines der fünfzehn Spiele von **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**.
+Es läuft eigenständig **und** als eines der achtzehn Spiele von **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**.
 Hier kannst du es spielen: [dulzoltan.hu/arcade/#/play/ulti](https://dulzoltan.hu/arcade/#/play/ulti).
 
 [![CI](https://github.com/ZoliQua/Ulti-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Ulti-Game/actions/workflows/ci.yml)
@@ -59,6 +59,9 @@ Speicherformat über das eingebundene [`src/arcade/`](./src/arcade)-Kit.
 | ♠️ Solitaire | [Solitaire-Game](https://github.com/ZoliQua/Solitaire-Game) | Karten |
 | 🎴 **Ulti** (dieses Repo) | [Ulti-Game](https://github.com/ZoliQua/Ulti-Game) | Karten |
 | 🂡 Snapszer | [Snapszer-Game](https://github.com/ZoliQua/Snapszer-Game) | Karten |
+| ♟️ Dame | [Checkers-Game](https://github.com/ZoliQua/Checkers-Game) | Strategie |
+| 🔳 Sudoku | [Sudoku-Game](https://github.com/ZoliQua/Sudoku-Game) | Logik |
+| 🖼️ Nonogramm | [Nonogram-Game](https://github.com/ZoliQua/Nonogram-Game) | Logik |
 
 ## ✨ Funktionen
 

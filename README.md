@@ -7,7 +7,7 @@
 József design, with the Tell figures and the four season aces. The game has real bidding with the talon, the classic contracts
 (Passz, Negyvenszáz, Ulti, Betli, Durchmars, Húszszáz, Színtelen durchmars), the piros doubling, Kontra and Hungarian scoring.
 A session is ten deals. A readable log records every bid and trick.
-It runs on its own **and** as one of the fifteen games of **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**.
+It runs on its own **and** as one of the eighteen games of **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**.
 Play it at [dulzoltan.hu/arcade/#/play/ulti](https://dulzoltan.hu/arcade/#/play/ulti).
 
 [![CI](https://github.com/ZoliQua/Ulti-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Ulti-Game/actions/workflows/ci.yml)
@@ -58,6 +58,9 @@ format through the vendored [`src/arcade/`](./src/arcade) kit.
 | ♠️ Solitaire | [Solitaire-Game](https://github.com/ZoliQua/Solitaire-Game) | Cards |
 | 🂡 Snapszer | [Snapszer-Game](https://github.com/ZoliQua/Snapszer-Game) | Cards |
 | 🎴 **Ulti** (this repo) | [Ulti-Game](https://github.com/ZoliQua/Ulti-Game) | Cards |
+| ♟️ Checkers | [Checkers-Game](https://github.com/ZoliQua/Checkers-Game) | Strategy |
+| 🔳 Sudoku | [Sudoku-Game](https://github.com/ZoliQua/Sudoku-Game) | Logic |
+| 🖼️ Nonogram | [Nonogram-Game](https://github.com/ZoliQua/Nonogram-Game) | Logic |
 
 ## ✨ Features
 
